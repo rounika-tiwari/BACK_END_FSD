@@ -1,0 +1,14 @@
+{
+  "name": "mongodb-crud",
+  "version": "1.0.0",
+  "description": "CRUD operations on studentDB.students",
+  "main": "crud.js",
+  "scripts": {
+    "start": "node crud.js"
+  },
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "mongodb": "^8.0.0"
+  }
+}
