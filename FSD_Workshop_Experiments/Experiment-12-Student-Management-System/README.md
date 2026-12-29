@@ -2,7 +2,7 @@
 
 A MERN application for managing student records.
 
-- **GitHub repository:** https://github.com/rohankanaujia90/Backend_FSD
+- **GitHub repository:** https://github.com/rounika-tiwari/BACK_END_FSD
 - **Live link:** _not deployed yet_
 
 ![Student list](screenshots/student-list.png)

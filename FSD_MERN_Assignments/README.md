@@ -2,7 +2,7 @@
 
 **Name:** _add your name_
 **Roll Number:** _add your roll number_
-**Repository:** https://github.com/rohankanaujia90/Backend_FSD
+**Repository:** https://github.com/rounika-tiwari/BACK_END_FSD
 
 | # | Assignment | Folder | Technologies |
 |---|------------|--------|--------------|

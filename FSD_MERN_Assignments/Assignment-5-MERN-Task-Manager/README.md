@@ -2,7 +2,7 @@
 
 Keep track of study tasks with a subject, due date and priority.
 
-- **GitHub repository:** https://github.com/rohankanaujia90/Backend_FSD
+- **GitHub repository:** https://github.com/rounika-tiwari/BACK_END_FSD
 - **Live link:** _not deployed yet_
 
 ## Features
