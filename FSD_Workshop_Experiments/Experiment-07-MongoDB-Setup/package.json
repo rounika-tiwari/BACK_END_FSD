@@ -1,0 +1,14 @@
+{
+  "name": "mongodb-setup",
+  "version": "1.0.0",
+  "description": "Create studentDB with a students collection",
+  "main": "create-database.js",
+  "scripts": {
+    "start": "node create-database.js"
+  },
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "mongodb": "^8.0.0"
+  }
+}
