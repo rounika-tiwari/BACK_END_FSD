@@ -1,0 +1,47 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 822 >>
+stream
+BT /F1 20 Tf 60 770 Td (JavaScript Notes) Tj /F2 12 Tf 0 -40 Td
+(1. Use const by default and let when a value must be reassigned.) Tj 0 -24 Td
+(2. Arrow functions are a short syntax: \(a, b\) => a + b.) Tj 0 -24 Td
+(3. Template literals insert values into strings with ${value}.) Tj 0 -24 Td
+(4. Destructuring unpacks values: const { name } = student.) Tj 0 -24 Td
+(5. The spread operator copies data: { ...student, age: 20 }.) Tj 0 -24 Td
+(6. map\(\) transforms, filter\(\) selects and reduce\(\) combines array items.) Tj 0 -24 Td
+(7. === compares value and type; == converts types first.) Tj 0 -24 Td
+(8. A Promise represents a value that will be available later.) Tj 0 -24 Td
+(9. async/await makes promise code read like normal code.) Tj 0 -24 Td
+(10. Use try/catch to handle errors in async functions.) Tj 0 -24 Td
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000001124 00000 n 
+0000001199 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1269
+%%EOF

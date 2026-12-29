@@ -1,0 +1,46 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 766 >>
+stream
+BT /F1 20 Tf 60 770 Td (React Notes) Tj /F2 12 Tf 0 -40 Td
+(1. React builds user interfaces from reusable components.) Tj 0 -24 Td
+(2. JSX lets you write HTML-like markup inside JavaScript.) Tj 0 -24 Td
+(3. Props pass data from a parent component to a child component.) Tj 0 -24 Td
+(4. useState stores values that change and re-renders the component.) Tj 0 -24 Td
+(5. useEffect runs side effects such as fetching data from an API.) Tj 0 -24 Td
+(6. Render lists with map\(\) and give every item a unique key.) Tj 0 -24 Td
+(7. Use filter\(\) before map\(\) to build a search feature.) Tj 0 -24 Td
+(8. Controlled inputs take their value from state and update it in onChange.) Tj 0 -24 Td
+(9. Never change state directly; always call the setter function.) Tj 0 -24 Td
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000001068 00000 n 
+0000001143 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1213
+%%EOF
