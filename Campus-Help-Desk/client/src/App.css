@@ -1,0 +1,39 @@
+* { box-sizing: border-box; }
+body { font-family: 'Segoe UI', Arial, sans-serif; background: #f3f5f7; color: #1f2933; margin: 0; }
+header { background: #1d3557; color: #fff; padding: 20px 24px; }
+header h1 { margin: 0; font-size: 26px; }
+header p { margin: 4px 0 0; }
+main { max-width: 1120px; margin: 0 auto; padding: 24px; display: grid; grid-template-columns: 320px 1fr; gap: 24px; align-items: start; }
+
+input, select, textarea, button { font: inherit; padding: 9px; border: 1px solid #aab4be; border-radius: 4px; background: #fff; color: inherit; }
+textarea { resize: vertical; }
+button { cursor: pointer; background: #1d3557; border-color: #1d3557; color: #fff; }
+button:disabled { opacity: 0.5; cursor: default; }
+button.plain { background: #fff; color: #1d3557; border-color: #aab4be; }
+button.danger { color: #b3261e; }
+
+.request-form { background: #fff; border: 1px solid #d7dde3; border-radius: 6px; padding: 20px; display: grid; gap: 14px; }
+.request-form h2 { margin: 0; font-size: 20px; }
+.request-form label { display: grid; gap: 4px; }
+.actions { display: flex; gap: 8px; }
+
+.filters { display: flex; flex-wrap: wrap; gap: 8px; }
+.filters input { flex: 1; min-width: 200px; }
+.tabs { display: flex; flex-wrap: wrap; gap: 6px; width: 100%; }
+.tabs button { background: #fff; color: #1f2933; border-color: #aab4be; }
+.tabs button[aria-pressed='true'] { background: #1d3557; border-color: #1d3557; color: #fff; }
+
+ul { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 12px; }
+.request { background: #fff; border: 1px solid #d7dde3; border-radius: 6px; padding: 16px; }
+.request p { margin: 8px 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.request small { color: #52606d; overflow-wrap: anywhere; }
+.request-top { display: flex; justify-content: space-between; gap: 12px; }
+.pressing { color: #b3261e; font-weight: 600; }
+.request-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.request-actions select { margin-right: auto; }
+.open .request-actions select { background: #fff3d6; }
+.in-progress .request-actions select { background: #dcebfa; }
+.resolved .request-actions select { background: #dff3e4; }
+.error { background: #fdecea; color: #b3261e; padding: 10px; border-radius: 4px; margin-top: 0; }
+
+@media (max-width: 800px) { main { grid-template-columns: minmax(0, 1fr); padding: 16px; } }
