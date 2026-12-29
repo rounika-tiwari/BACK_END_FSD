@@ -1,0 +1,12 @@
+# Render Blueprint for the Student Management System (Experiment 12)
+services:
+  - type: web
+    name: student-management-system
+    runtime: docker
+    plan: free
+    dockerfilePath: ./FSD_Workshop_Experiments/Experiment-12-Student-Management-System/Dockerfile
+    dockerContext: ./FSD_Workshop_Experiments/Experiment-12-Student-Management-System
+    healthCheckPath: /api/health
+    envVars:
+      - key: MONGO_URI
+        sync: false
