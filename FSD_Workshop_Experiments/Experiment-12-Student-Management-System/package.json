@@ -1,0 +1,21 @@
+{
+  "name": "student-management-system",
+  "version": "1.0.0",
+  "description": "Student Management System built with the MERN stack",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node --watch server/server.js",
+    "client": "npm run dev --prefix client",
+    "build": "npm ci --prefix client --include=dev && npm run build --prefix client",
+    "seed": "node server/seed.js",
+    "test": "node --test server/tests/*.test.js"
+  },
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.7"
+  }
+}
